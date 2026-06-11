@@ -1,0 +1,25 @@
+# --- Input data (large, auto-downloaded by the notebook) ---
+data/
+*.zip
+*.fa.gz
+*.vcf.gz*
+
+# --- Large, regenerable result tables (regenerate via the notebook) ---
+# The small deliverables (candidates_ranked.csv, peptides_filtered.csv) ARE tracked.
+results/peptides.csv
+results/peptides_binding.csv
+
+# --- OS / editor / notebook junk ---
+__MACOSX/
+.DS_Store
+.ipynb_checkpoints/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Personal / prep material — never publish ---
+*.docx
+*.pdf

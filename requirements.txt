@@ -1,0 +1,14 @@
+# Tumor Neoantigen Prediction Pipeline — Python 3.10
+# Tested versions in parentheses.
+
+pysam>=0.22          # (tested 0.24.0)  VCF parsing via htslib
+mhcflurry>=2.1       # (tested 2.2.1)   class I binding & presentation
+pandas>=2.0          # tabular results
+numpy>=1.24          # numerics
+
+# Notebook execution
+jupyterlab
+ipykernel
+
+# After install, fetch the MHCflurry models once:
+#   mhcflurry-downloads fetch
